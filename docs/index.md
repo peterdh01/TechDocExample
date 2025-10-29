@@ -11,3 +11,6 @@ test of lower case
 **Introduction to Doc Example**
 
 Second Example of a description for Doc Example
+
+---
+Added by me
