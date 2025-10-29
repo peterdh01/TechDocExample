@@ -3,5 +3,8 @@ site_description: 'An example of doc site with multiple nav links'
 
 nav:
   - Introduction: index.md
+  - Getting started: getting-started.md
+  - API reference: api-reference.md
+  - Troubleshooting: trouble.md
 plugins:
   - techdocs-core
